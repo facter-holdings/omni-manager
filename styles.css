@@ -102,9 +102,8 @@ main:focus, .apply:focus, .done:focus { outline: none; }
 .btn.close { margin-top: .5rem; background: var(--gray); color: var(--sub); }
 .btn.close:hover { background: var(--line); }
 
-/* 예시 표시와 작은 알약 */
-.tag, .badge { flex: none; padding: .4375rem .6875rem; border-radius: var(--r-pill); background: var(--gray); color: var(--sub); font-size: .875rem; font-weight: 600; line-height: 1; }
-.badge { background: var(--blue-tint); color: var(--blue-dark); font-weight: 700; }
+/* 예시 표시 */
+.tag { flex: none; padding: .4375rem .6875rem; border-radius: var(--r-pill); background: var(--gray); color: var(--sub); font-size: .875rem; font-weight: 600; line-height: 1; }
 /* 공개 전에 채울 항목 */
 .todo { padding: .1em .35em; border-radius: .25rem; background: var(--red-tint); color: var(--red); font-weight: 700; }
 
@@ -114,9 +113,9 @@ main:focus, .apply:focus, .done:focus { outline: none; }
 .tiles p { font: var(--t-tile); letter-spacing: -.015em; color: var(--ink-2); }
 .tiles img { flex: none; width: 9.5rem; }
 
-/* 큰 사진 */
-.photo { display: block; margin-top: 2rem; }
-.photo img { width: 100%; border-radius: var(--r-photo); }
+/* 맡기는 일 제목: 아래 광고 예시와 붙여 놓는다. */
+.work-head { padding-bottom: 0; }
+.work-head + .row { padding-top: 4rem; }
 
 /* 번호 순서 */
 .numbered { display: grid; gap: .875rem; margin-top: 1.75rem; counter-reset: n; }
@@ -229,8 +228,7 @@ select.input option { color: var(--ink); }
 /* 떠 있는 신청 막대: 첫 화면 문구와 신청폼이 보이지 않을 때만 나온다. */
 .dock { position: fixed; inset: auto var(--gutter) max(2.5rem, env(safe-area-inset-bottom)); z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 1rem; max-width: var(--wrap); margin-inline: auto; padding: .5rem .75rem .5rem 1.375rem; border-radius: var(--r-pill); background: var(--white); box-shadow: var(--shadow-dock); visibility: hidden; opacity: 0; transform: translateY(1rem); transition: opacity .2s, transform .2s, visibility .2s; }
 .dock.on { visibility: visible; opacity: 1; transform: none; }
-.dock p { display: flex; align-items: center; gap: .875rem; }
-.dock small { font-size: 1.0625rem; font-weight: 600; }
+.dock p { font-size: 1.0625rem; font-weight: 600; }
 
 /* 5. 페이지 구역 */
 /* 머리글 */
@@ -255,7 +253,6 @@ select.input option { color: var(--ink); }
 .hero .second span:nth-child(3) { animation-delay: .46s; }
 .hero .lead { max-width: 40rem; margin: 2rem auto 2.5rem; font: 500 1.25rem/1.6 var(--sans); color: var(--sub); }
 .hero .lead strong { display: inline-block; font-weight: 700; color: var(--ink-2); }
-.terms { margin-top: 1.125rem; font-size: var(--t-small); color: var(--sub); }
 .down { margin-top: 2.5rem; color: var(--field-line); animation: bob 1.6s ease-in-out infinite; }
 @keyframes rise { from { opacity: 0; transform: translateY(1.5rem); } }
 @keyframes bob { 50% { transform: translateY(.5rem); opacity: .5; } }

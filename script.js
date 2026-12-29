@@ -103,7 +103,7 @@ form.addEventListener("submit", async (e) => {
   };
 
   submit.disabled = true;
-  status.textContent = "신청 내용을 보내고 있습니다.";
+  status.textContent = "신청 내용을 보내고 있어요.";
   try {
     if (!FORM_ENDPOINT) throw new Error("FORM_ENDPOINT가 비어 있습니다.");
     const res = await fetch(FORM_ENDPOINT, {
@@ -115,13 +115,13 @@ form.addEventListener("submit", async (e) => {
     form.hidden = true;
     $(".quick-head").hidden = true;
     sheet.setAttribute("aria-labelledby", "done-title");
-    if (ROUND_FULL) $("#done p").textContent = "다음 모집 때 남겨주신 번호로 문자를 보내드리겠습니다.";
+    if (ROUND_FULL) $("#done p").textContent = "다음 모집 때 남겨주신 번호로 문자를 보내드릴게요.";
     $("#done").hidden = false;
     $("#done").focus();
   } catch (err) {
     console.error(err);
     status.classList.add("bad");
-    status.textContent = "신청 내용을 보내지 못했습니다. 적으신 내용은 그대로 있으니 잠시 후 다시 눌러주세요.";
+    status.textContent = "신청 내용을 보내지 못했어요. 적으신 내용은 그대로 있으니 잠시 후 다시 눌러주세요.";
   } finally {
     submit.disabled = false;
   }
