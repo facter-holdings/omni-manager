@@ -7,12 +7,12 @@
   <meta name="description" content="배민·쿠팡이츠·요기요 광고를 매주 제안하고, 메뉴 등록과 심사 대응을 대신하는 배달앱 매니저입니다. 한 매장 월 33만 원, 부가세 포함.">
   <!-- 공개 전: class="todo" 항목을 모두 채우고, script.js의 FORM_ENDPOINT를 넣은 뒤 아래 robots 줄을 지운다. -->
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#17100c">
+  <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
   <meta property="og:title" content="미뤄둔 배달앱 일, 옴니 매니저에게 맡기세요">
   <meta property="og:description" content="배민·쿠팡이츠·요기요 광고와 메뉴를 맡기세요. 한 매장 월 33만 원, 부가세 포함.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231b64da'/%3E%3Cpath d='M9 16.5l5 5L23.5 11' fill='none' stroke='%23fff' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%233182f6'/%3E%3Cpath d='M9 16.5l5 5L23.5 11' fill='none' stroke='%23fff' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="styles.css">
@@ -20,146 +20,159 @@
 <body>
   <a class="skip" href="#main">본문으로 이동</a>
 
+  <header class="top" id="top">
+    <div class="wrap">
+      <a class="brand" href="#main"><svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#3182f6"/><path d="M9 16.5l5 5L23.5 11" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>옴니 매니저</a>
+      <nav aria-label="페이지 안내">
+        <a href="#work">맡기는 일</a>
+        <a href="#price">가격</a>
+        <a href="#faq">자주 묻는 질문</a>
+      </nav>
+      <a class="btn tint" href="#apply" data-cta>이용 신청하기</a>
+    </div>
+  </header>
+
   <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
-      <picture class="hero-photo">
-        <source media="(max-width: 38.75rem)" srcset="images/hero-mobile.webp" width="900" height="1700">
-        <img src="images/hero.webp" width="2040" height="1230" fetchpriority="high" alt="식당 카운터 위에 놓인 배달 봉투와 떡볶이, 광고 제안 메시지가 열린 휴대폰">
-      </picture>
-      <header class="top">
-        <a class="brand" href="#main">옴니 매니저</a>
-        <nav aria-label="페이지 안내">
-          <a href="#work">맡기는 일</a>
-          <a href="#price">가격</a>
-          <a href="#faq">자주 묻는 질문</a>
-        </nav>
-      </header>
       <div class="hero-copy">
-        <h1 id="hero-title">미뤄둔 배달앱 일,<br>옴니 매니저에게<br>맡기세요</h1>
+        <h1 id="hero-title"><span class="first"><span>미뤄둔</span> <span>배달앱</span> <span>일,</span></span> <span class="second"><span>옴니</span> <span>매니저에게</span> <span>맡기세요</span></span></h1>
         <p class="lead">매주 광고 제안부터 메뉴 이미지, 등록, 심사 대응까지 맡습니다. <strong>사장님은 승인만 하세요.</strong></p>
-        <div class="hero-cta">
-          <a class="btn" href="#apply" data-cta>이용 신청하기</a>
-          <p>한 매장 월 33만 원, 부가세 포함<br>배달앱 광고비 별도</p>
-        </div>
+        <a class="btn" href="#apply" data-cta>이용 신청하기</a>
+        <p class="terms">한 매장 월 33만 원, 부가세 포함<br>배달앱 광고비 별도</p>
       </div>
+      <svg class="down" viewBox="0 0 52 18" width="52" height="18" aria-hidden="true"><path d="M3 3l23 11L49 3" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </section>
 
-    <section class="wide situation" aria-labelledby="situation-title">
-      <h2 id="situation-title" class="center">광고비는 나가는데, 매출에 도움이 되는지 알기 어려우신가요?</h2>
-      <ul class="pills">
-        <li>광고로 들어온 주문인지, 원래 올 주문인지 모르겠다</li>
-        <li>광고를 끄면 주문이 줄까 봐 못 끄겠다</li>
-        <li>사진 바꿔야지 하고 또 한 주가 갔다</li>
-        <li>마감하고 앱마다 사진 크기를 맞춘다</li>
+    <section class="wrap section" aria-labelledby="situation-title">
+      <h2 id="situation-title" data-reveal>광고비는 나가는데, 매출에 도움이 되는지 알기 어려우신가요?</h2>
+      <ul class="tiles">
+        <li data-reveal><p>광고로 들어온 주문인지, 원래 올 주문인지 모르겠다</p><img src="images/icon-ad.webp" width="360" height="360" loading="lazy" alt=""></li>
+        <li data-reveal><p>광고를 끄면 주문이 줄까 봐 못 끄겠다</p><img src="images/icon-toggle.webp" width="360" height="360" loading="lazy" alt=""></li>
+        <li data-reveal><p>사진 바꿔야지 하고 또 한 주가 갔다</p><img src="images/icon-week.webp" width="360" height="360" loading="lazy" alt=""></li>
+        <li data-reveal><p>마감하고 앱마다 사진 크기를 맞춘다</p><img src="images/icon-photo.webp" width="360" height="360" loading="lazy" alt=""></li>
       </ul>
     </section>
 
     <!-- 예시의 수치와 사진은 모두 만든 것이다. -->
-    <section class="wide work" id="work" aria-labelledby="work-title">
-      <h2 id="work-title">광고와 메뉴, 함께 맡기세요</h2>
-      <div class="work-cards">
-        <article class="card card-big">
-          <div class="copy">
-            <h3>이번 주 광고비, 얼마가 맞을까요?</h3>
-            <ol class="numbered">
-              <li>지난주 매출과 광고를 함께 봅니다</li>
-              <li>줄일지, 늘릴지, 그대로 둘지 말씀드립니다</li>
-              <li>사장님이 정하십니다</li>
-              <li>정하신 대로 바꾸고 다음 주에 다시 봅니다</li>
-            </ol>
-          </div>
-          <figure class="panel" aria-label="매주 받는 광고 제안 예시">
-            <p class="panel-head"><span>매주 받는 광고 제안</span><span class="tag">예시</span></p>
-            <p class="lead">사장님, 이번 주는 배민 우리가게클릭 예산을 <span>월 30만 원에서</span> <span>24만 원으로</span> 줄이시는 게 좋겠습니다. 쿠팡이츠와 요기요는 그대로 두셔도 됩니다.</p>
-            <p class="reason">우리가게클릭은 클릭이 180번에서 240번으로 늘었는데, 광고로 들어온 주문은 12건 그대로입니다.</p>
-            <div>
-              <table class="table num">
-                <caption>그 전주 → 지난주</caption>
-                <thead><tr><td></td><th scope="col">광고비</th><th scope="col">광고 주문</th><th scope="col">전체 주문</th></tr></thead>
-                <tbody>
-                  <tr class="key"><th scope="row">배민</th><td>5.4 → 7.2만</td><td>12 → 12</td><td>58 → 57</td></tr>
-                  <tr><th scope="row">쿠팡이츠</th><td>3.6 → 4.6만</td><td>21 → 27</td><td>62 → 63</td></tr>
-                  <tr><th scope="row">요기요</th><td>0.8 → 1.2만</td><td>4 → 6</td><td>21 → 22</td></tr>
-                </tbody>
-              </table>
-              <small>광고비는 원, 부가세 별도. 주문은 건수.</small>
-            </div>
-            <p class="ask">이렇게 바꿔도 괜찮으실까요?</p>
-            <p class="bubble me">네, 그렇게 해주세요.</p>
-          </figure>
-        </article>
+    <section id="work" aria-labelledby="work-title">
+      <div class="wrap section">
+        <h2 id="work-title" data-reveal>광고와 메뉴, 함께 맡기세요</h2>
+        <picture class="photo" data-reveal>
+          <source media="(max-width: 37.49rem)" srcset="images/desk-mobile.webp" width="1080" height="1272">
+          <img src="images/desk.webp" width="2000" height="1126" loading="lazy" alt="식당 테이블 위에 놓인 배달 봉투와 떡볶이, 광고 제안 메시지가 열린 휴대폰">
+        </picture>
+      </div>
 
-        <article class="card card-big brown">
-          <figure class="panel" aria-label="메뉴 등록 결과 예시">
-            <p class="panel-head"><span>메뉴 등록 결과</span><span class="tag">예시</span></p>
-            <p class="bubble me">신메뉴 3개 올려주시고, 어두운 사진 2장도 손봐주세요.</p>
-            <div class="photos">
-              <img src="images/menu-before.webp" width="1000" height="700" loading="lazy" alt="어둡게 찍힌 떡볶이 사진">
-              <img src="images/menu-after.webp" width="1000" height="700" loading="lazy" alt="밝게 보정한 떡볶이 사진">
-            </div>
-            <p class="lead">사장님, 신메뉴 3개와 사진 2장 모두 승인됐습니다.</p>
-            <p class="reason">배민에서 사진 1장이 반려돼 고쳐서 다시 올렸고, 지금은 세 앱에서 잘 보입니다.</p>
-            <table class="table">
-              <caption>앱에서 확인한 결과</caption>
-              <thead><tr><td></td><th scope="col">신메뉴 3개</th><th scope="col">사진 2장</th></tr></thead>
+      <article class="wrap section row">
+        <div class="copy" data-reveal>
+          <h3>이번 주 광고비, 얼마가 맞을까요?</h3>
+          <ol class="numbered">
+            <li>지난주 매출과 광고를 함께 봅니다</li>
+            <li>줄일지, 늘릴지, 그대로 둘지 말씀드립니다</li>
+            <li>사장님이 정하십니다</li>
+            <li>정하신 대로 바꾸고 다음 주에 다시 봅니다</li>
+          </ol>
+        </div>
+        <figure class="phone" data-reveal aria-label="매주 받는 광고 제안 예시">
+          <p class="panel-head"><span>매주 받는 광고 제안</span><span class="tag">예시</span></p>
+          <p class="lead">사장님, 이번 주는 배민 우리가게클릭 예산을 <span>월 30만 원에서</span> <span>24만 원으로</span> 줄이시는 게 좋겠습니다. 쿠팡이츠와 요기요는 그대로 두셔도 됩니다.</p>
+          <p class="reason">우리가게클릭은 클릭이 180번에서 240번으로 늘었는데, 광고로 들어온 주문은 12건 그대로입니다.</p>
+          <div>
+            <table class="table num">
+              <caption>그 전주 → 지난주</caption>
+              <thead><tr><td></td><th scope="col">광고비</th><th scope="col">광고 주문</th><th scope="col">전체 주문</th></tr></thead>
               <tbody>
-                <tr><th scope="row">배민</th><td>승인</td><td><strong>재신청 후 승인</strong></td></tr>
-                <tr><th scope="row">쿠팡이츠</th><td>승인</td><td>승인</td></tr>
-                <tr><th scope="row">요기요</th><td>승인</td><td>승인</td></tr>
+                <tr class="key"><th scope="row">배민</th><td>5.4 → 7.2만</td><td>12 → 12</td><td>58 → 57</td></tr>
+                <tr><th scope="row">쿠팡이츠</th><td>3.6 → 4.6만</td><td>21 → 27</td><td>62 → 63</td></tr>
+                <tr><th scope="row">요기요</th><td>0.8 → 1.2만</td><td>4 → 6</td><td>21 → 22</td></tr>
               </tbody>
             </table>
-          </figure>
-          <div class="copy">
-            <h3>신메뉴, 승인될 때까지 맡겨두세요</h3>
-            <ol class="numbered">
-              <li>메뉴 이름과 설명, 사진을 준비합니다</li>
-              <li>사장님이 확인하시면 앱에 올립니다</li>
-              <li>반려되면 고쳐서 다시 올립니다</li>
-              <li>앱에 잘 보이는지 확인하고 알려드립니다</li>
-            </ol>
+            <small>광고비는 원, 부가세 별도. 주문은 건수.</small>
           </div>
-        </article>
-        <p class="example-note">만든 예시이며 실제 매장의 결과가 아닙니다.</p>
+          <p class="ask">이렇게 바꿔도 괜찮으실까요?</p>
+          <p class="bubble me">네, 그렇게 해주세요.</p>
+        </figure>
+      </article>
 
-        <div class="split">
-          <article class="card card-half olive">
-            <div class="copy">
+      <div class="band">
+        <div class="wrap section">
+          <div class="rows">
+          <article class="row flip">
+            <div class="copy" data-reveal>
+              <h3>신메뉴, 승인될 때까지 맡겨두세요</h3>
+              <ol class="numbered">
+                <li>메뉴 이름과 설명, 사진을 준비합니다</li>
+                <li>사장님이 확인하시면 앱에 올립니다</li>
+                <li>반려되면 고쳐서 다시 올립니다</li>
+                <li>앱에 잘 보이는지 확인하고 알려드립니다</li>
+              </ol>
+            </div>
+            <figure class="panel" data-reveal aria-label="메뉴 등록 결과 예시">
+              <p class="panel-head"><span>메뉴 등록 결과</span><span class="tag">예시</span></p>
+              <p class="bubble me">신메뉴 3개 올려주시고, 어두운 사진 2장도 손봐주세요.</p>
+              <div class="photos">
+                <img src="images/menu-before.webp" width="1000" height="700" loading="lazy" alt="어둡게 찍힌 떡볶이 사진">
+                <img src="images/menu-after.webp" width="1000" height="700" loading="lazy" alt="밝게 보정한 떡볶이 사진">
+              </div>
+              <p class="lead">사장님, 신메뉴 3개와 사진 2장 모두 승인됐습니다.</p>
+              <p class="reason">배민에서 사진 1장이 반려돼 고쳐서 다시 올렸고, 지금은 세 앱에서 잘 보입니다.</p>
+              <table class="table">
+                <caption>앱에서 확인한 결과</caption>
+                <thead><tr><td></td><th scope="col">신메뉴 3개</th><th scope="col">사진 2장</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">배민</th><td>승인</td><td><strong>재신청 후 승인</strong></td></tr>
+                  <tr><th scope="row">쿠팡이츠</th><td>승인</td><td>승인</td></tr>
+                  <tr><th scope="row">요기요</th><td>승인</td><td>승인</td></tr>
+                </tbody>
+              </table>
+            </figure>
+          </article>
+          <article class="row">
+            <div class="copy" data-reveal>
               <h3>광고비와 메뉴 가격은 승인받고 바꿉니다</h3>
               <p>쿠폰과 메뉴 삭제도 마찬가지입니다. 답이 없으시면 그대로 둡니다.</p>
             </div>
-            <div class="panel">
+            <div class="panel" data-reveal>
               <p class="panel-head"><span>옴니 매니저와의 대화</span><span class="tag">예시</span></p>
               <p class="bubble">우리가게클릭 예산을 5만 원 늘려볼까요?</p>
               <p class="bubble me">이번 달은 그대로 갈게요.</p>
               <p class="bubble">네, 그대로 두겠습니다.</p>
             </div>
           </article>
-          <article class="card card-half slate">
-            <div class="copy">
+          <article class="row flip">
+            <div class="copy" data-reveal>
               <h3>같은 말씀 두 번 안 하셔도 됩니다</h3>
               <p>할인을 싫어하시는지, 지난번에 왜 그렇게 정하셨는지 적어두고 다음 제안에 반영합니다.</p>
             </div>
-            <div class="panel">
+            <div class="panel" data-reveal>
               <p class="panel-head"><span>옴니 매니저와의 대화</span><span class="tag">예시</span></p>
               <p class="bubble me">할인은 웬만하면 안 하고 싶어요.</p>
               <p class="bubble">지난번에 할인은 피하고 싶다고 하셔서, 이번 제안에서는 뺐습니다.</p>
             </div>
           </article>
+          </div>
+          <p class="example-note">만든 예시이며 실제 매장의 결과가 아닙니다.</p>
         </div>
       </div>
     </section>
 
-    <section class="on-gray" id="price" aria-labelledby="price-title">
-      <div class="wide split">
-        <div class="price-photo">
-          <img src="images/price.webp" width="1200" height="1000" loading="lazy" alt="포장된 배달 봉투와 떡볶이 그릇">
-          <h2 id="price-title"><span>한 매장에</span> <span>월 33만 원입니다</span></h2>
-          <p>한 달씩 계좌이체로 선결제합니다. 다음 달 금액도 같습니다.</p>
-          <p>요청 횟수에는 제한이 없습니다. 언제까지 되는지 먼저 말씀드립니다.</p>
+    <section class="wrap section" id="price" aria-labelledby="price-title">
+      <div class="center" data-reveal>
+        <h2 id="price-title">한 매장에 <span class="nowrap">월 33만 원입니다</span></h2>
+        <p class="sub">한 달씩 계좌이체로 선결제합니다. 다음 달 금액도 같습니다.</p>
+        <p class="sub">요청 횟수에는 제한이 없습니다. 언제까지 되는지 먼저 말씀드립니다.</p>
+      </div>
+      <div class="pair">
+        <div class="card" data-reveal>
+          <p class="card-title">옴니 매니저 이용료</p>
+          <p class="total"><strong>330,000원</strong><span>한 매장, 한 달<small>부가세 포함</small></span></p>
+          <div class="extra">
+            <div><h3>별도</h3><p>배달앱 광고비</p></div>
+            <div><h3>맡지 않는 일</h3><p>음식 촬영, 레시피 개발, 오프라인 매장 운영, <span class="nowrap">회계·세무</span></p></div>
+          </div>
         </div>
-        <div class="card white receipt">
-          <p class="receipt-title">옴니 매니저 이용료</p>
-          <h3>포함</h3>
+        <div class="card" data-reveal>
+          <h3 class="card-title">포함</h3>
           <ul class="included">
             <li>배민, 쿠팡이츠, 요기요</li>
             <li>주 1회 성과 보고, 광고 제안과 설정 변경</li>
@@ -168,127 +181,92 @@
             <li>영업시간, 휴무 등 매장 정보 변경</li>
             <li>빠진 사진, 앱마다 다른 정보 점검</li>
           </ul>
-          <p class="total"><span>한 매장, 한 달<small>부가세 포함</small></span><strong>330,000원</strong></p>
-          <div class="extra">
-            <div><h3>별도</h3><p>배달앱 광고비</p></div>
-            <div><h3>맡지 않는 일</h3><p>음식 촬영, 레시피 개발, 오프라인 매장 운영, <span class="nowrap">회계·세무</span></p></div>
-          </div>
         </div>
       </div>
     </section>
 
-    <section class="wide" aria-labelledby="steps-title">
-      <h2 id="steps-title" class="center">신청하시면 영업일 2일 안에 문자드립니다</h2>
-      <ol class="steps">
-        <li><h3>신청</h3><p>맡기고 싶은 일을 적어주세요.</p></li>
+    <section class="wrap section" aria-labelledby="steps-title">
+      <h2 id="steps-title" class="center" data-reveal>신청하시면 영업일 2일 안에 문자드립니다</h2>
+      <ol class="steps" data-reveal>
+        <li><h3>신청</h3><p>휴대폰 번호와 맡기고 싶은 일을 남겨주세요.</p></li>
         <li><h3>문자 답변</h3><p>진행 여부를 알려드립니다. 주말과 공휴일은 영업일에서 뺍니다.</p></li>
         <li><h3>입금</h3><p>업무 범위와 답변 시간을 확인하신 뒤 입금합니다.</p></li>
         <li><h3>시작</h3><p>매장 사정을 듣고 첫 업무를 시작합니다.</p></li>
       </ol>
     </section>
 
-    <section class="narrow faq" id="faq" aria-labelledby="faq-title">
-      <h2 id="faq-title" class="center">자주 묻는 질문</h2>
+    <section class="wrap section faq" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title" data-reveal>자주 묻는 질문</h2>
       <div class="faq-list">
         <details open><summary>매출이 오르나요?</summary><p>오른다고 약속드리지는 못합니다. 매주 숫자를 보고 무엇을 바꾸고 무엇을 그대로 둘지 말씀드립니다.</p></details>
         <details><summary>배달앱 계정을 알려드려야 하나요?</summary><p>네. 메뉴와 광고를 변경하는 데 필요합니다. 메뉴 구성·가격·삭제, 광고 설정, 비용이 드는 변경과 먼저 제안드린 변경은 승인 없이 하지 않습니다. 계정 정보는 계약이 끝나는 시점에 모두 파기합니다.</p></details>
         <details><summary>급한 일은 바로 처리되나요?</summary><p>답변 시간이 정해져 있어 바로 처리하기 어려울 수 있습니다. 품절처럼 급한 일은 직접 처리하실 수 있게 방법을 안내합니다.</p></details>
         <details><summary>제가 할 일은 없나요?</summary><p>제안을 확인하고 승인해 주세요. 배달앱이 요구하는 대표자 본인인증도 직접 하셔야 합니다.</p></details>
-        <details><summary>리뷰 답글이나 다른 배달앱도 맡길 수 있나요?</summary><p>이용료에는 포함되지 않습니다. 신청폼에 적어주시면 가능한지 알려드립니다.</p></details>
+        <details><summary>리뷰 답글이나 다른 배달앱도 맡길 수 있나요?</summary><p>이용료에는 포함되지 않습니다. 답변 문자에 적어주시면 가능한지 알려드립니다.</p></details>
         <details><summary>중간에 그만두면 환불되나요?</summary><p><mark class="todo">[입력 필요: 중도 종료와 환불 기준]</mark></p></details>
       </div>
     </section>
 
-    <section class="on-gray apply" id="apply" aria-labelledby="apply-title" tabindex="-1">
-      <div class="wide">
+    <section class="apply" id="apply" aria-labelledby="apply-title" tabindex="-1">
+      <div class="wrap">
         <h2 id="apply-title" class="center">요즘 가장 손이 많이 가는 일은 무엇인가요?</h2>
-        <p class="apply-note center" data-full="이번 모집은 마감했습니다. 신청하시면 다음 모집 때 문자로 연락드립니다.">신청만으로 결제되거나 확정되지 않습니다.</p>
-
-        <div class="card white">
-          <form class="form" id="form" method="post">
-            <div class="field">
-              <label for="name">이름</label>
-              <input class="input" id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-err" data-msg="이름을 적어주세요.">
-              <p class="err" id="name-err"></p>
+        <!-- 좁은 화면에서는 script.js가 .quick을 아래 #sheet로 옮기고 이 버튼을 보여준다. -->
+        <a class="btn block open-sheet" href="#apply" data-cta>이용 신청하기</a>
+        <div id="quick-slot">
+          <div class="quick" id="quick">
+            <div class="quick-head">
+              <h3 id="quick-title" tabindex="-1" data-full="휴대폰 번호 알려주시면 다음 모집 때 문자드립니다">휴대폰 번호 알려주시면 <em>영업일 2일 안</em>에 문자드립니다</h3>
+              <p data-full="이번 모집은 마감했습니다.">신청만으로 결제되거나 확정되지 않습니다.</p>
             </div>
-            <div class="field">
-              <label for="phone">휴대폰 번호</label>
-              <p class="help" id="phone-help">이 번호로 문자를 보내드립니다.</p>
-              <input class="input" id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" required aria-describedby="phone-help phone-err" data-msg="답변받으실 휴대폰 번호를 적어주세요.">
-              <p class="err" id="phone-err"></p>
-            </div>
-            <div class="field">
-              <label for="store">매장명</label>
-              <p class="help" id="store-help">여러 곳이면 맡기실 한 곳만 적어주세요.</p>
-              <input class="input" id="store" name="store" type="text" autocomplete="organization" required aria-describedby="store-help store-err" data-msg="매장명을 적어주세요.">
-              <p class="err" id="store-err"></p>
-            </div>
-            <fieldset class="field" id="apps" aria-describedby="apps-err">
-              <legend>사용 중인 배달앱</legend>
-              <div class="chips">
-                <label><input type="checkbox" name="apps" value="배달의민족"><span>배달의민족</span></label>
-                <label><input type="checkbox" name="apps" value="쿠팡이츠"><span>쿠팡이츠</span></label>
-                <label><input type="checkbox" name="apps" value="요기요"><span>요기요</span></label>
-                <label><input type="checkbox" name="apps" value="기타" id="apps-other"><span>기타</span></label>
+            <form class="form" id="form" method="post">
+              <div class="field">
+                <label class="hide" for="phone">휴대폰 번호</label>
+                <input class="input" id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="휴대폰 번호" required aria-describedby="phone-err" data-msg="답변받으실 휴대폰 번호를 적어주세요.">
+                <p class="err" id="phone-err"></p>
               </div>
-              <p class="err" id="apps-err"></p>
-              <div class="other" id="other-wrap">
-                <label for="other">기타 배달앱 이름</label>
-                <input class="input" id="other" name="apps_other" type="text" aria-describedby="other-err" data-msg="앱 이름을 적어주세요.">
-                <p class="err" id="other-err"></p>
+              <div class="field">
+                <label class="hide" for="task">가장 먼저 맡기고 싶은 일</label>
+                <select class="input" id="task" name="task" required aria-describedby="task-err" data-msg="가장 먼저 맡기고 싶은 일을 골라주세요.">
+                  <option value="" disabled selected hidden>가장 먼저 맡기고 싶은 일</option>
+                  <option>광고 관리</option>
+                  <option>메뉴 관리</option>
+                  <option>기타</option>
+                </select>
+                <p class="err" id="task-err"></p>
               </div>
-            </fieldset>
-            <div class="field">
-              <label for="task">가장 먼저 맡기고 싶은 일</label>
-              <p class="help" id="task-help">예: 다음 주 광고비 정하기, 신메뉴 3개 등록</p>
-              <textarea class="input" id="task" name="task" rows="3" required aria-describedby="task-help task-err" data-msg="맡기고 싶은 일을 한 줄이라도 적어주세요."></textarea>
-              <p class="err" id="task-err"></p>
-            </div>
-            <fieldset class="field" id="source" aria-describedby="source-err">
-              <legend>알게 된 경로</legend>
-              <div class="chips">
-                <label><input type="radio" name="source" value="지인 소개" required><span>지인 소개</span></label>
-                <label><input type="radio" name="source" value="검색"><span>검색</span></label>
-                <label><input type="radio" name="source" value="SNS"><span>SNS</span></label>
-                <label><input type="radio" name="source" value="배달진단랩"><span>배달진단랩</span></label>
-                <label><input type="radio" name="source" value="기타"><span>기타</span></label>
-              </div>
-              <p class="err" id="source-err"></p>
-            </fieldset>
-
-            <div class="consents">
-              <div class="consent">
-                <label><input type="checkbox" id="privacy" name="privacy" value="동의" required aria-describedby="privacy-help privacy-err" data-msg="신청을 접수하려면 동의가 필요합니다."><span>개인정보 수집·이용에 동의합니다 (필수)</span></label>
-                <div class="help" id="privacy-help">
-                  <p>수집 항목: 이름, 휴대폰 번호, 매장명, 사용 중인 배달앱, 맡기고 싶은 일, 알게 된 경로</p>
+              <div class="consents">
+                <div class="consent">
+                  <label><input type="checkbox" id="privacy" name="privacy" value="동의"><span><b>필수</b> 개인정보 수집·이용에 동의합니다</span></label>
+                  <button class="more" type="button" id="privacy-more" aria-expanded="false" aria-controls="privacy-help" aria-label="개인정보 수집·이용 내용"></button>
+                </div>
+                <div class="help" id="privacy-help" hidden>
+                  <p>수집 항목: 휴대폰 번호, 가장 먼저 맡기고 싶은 일</p>
                   <p>이용 목적: 신청 검토와 답변</p>
                   <p>보관 기간: <mark class="todo">[입력 필요: 기간]</mark></p>
                   <p>동의하지 않으실 수 있으며, 이 경우 신청을 접수할 수 없습니다.</p>
                 </div>
-                <p class="err" id="privacy-err"></p>
+                <div class="consent">
+                  <label><input type="checkbox" id="next-round" name="next_round" value="동의"><span><b id="next-req">선택</b> 자리가 없으면 다음 모집 때 문자로 연락받겠습니다</span></label>
+                </div>
               </div>
-              <div class="consent">
-                <label><input type="checkbox" id="next-round" name="next_round" value="동의" aria-describedby="next-err" data-msg="다음 모집 때 연락을 받으려면 동의가 필요합니다."><span>자리가 없으면 다음 모집 때 문자로 연락받겠습니다 (<span id="next-req">선택</span>)</span></label>
-                <p class="err" id="next-err"></p>
-              </div>
+              <button class="btn block" type="submit">동의하고 신청하기</button>
+              <p class="status" id="status" role="status"></p>
+            </form>
+            <div class="done" id="done" tabindex="-1" hidden>
+              <h3 id="done-title">신청이 접수되었습니다</h3>
+              <p>영업일 2일 이내에 남겨주신 번호로 문자를 보내드리겠습니다.</p>
             </div>
-
-            <button class="btn block" type="submit" data-cta>이용 신청하기</button>
-            <p class="status" id="status" role="status"></p>
-          </form>
-
-          <div class="done" id="done" tabindex="-1" hidden>
-            <h3>신청이 접수되었습니다</h3>
-            <p>영업일 2일 이내에 남겨주신 번호로 문자를 보내드리겠습니다.</p>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="foot"><div><strong>옴니 매니저</strong><span>배민·쿠팡이츠·요기요 배달앱 관리</span></div></footer>
+  <footer class="foot"><div class="wrap"><strong>옴니 매니저</strong><span>배민·쿠팡이츠·요기요 배달앱 관리</span></div></footer>
 
-  <div class="dock" id="dock"><p>월 33만 원<small>부가세 포함, 광고비 별도</small></p><a class="btn small" href="#apply" data-cta>이용 신청하기</a></div>
+  <div class="dock" id="dock"><p><span class="badge">월 33만 원</span><small>부가세 포함, 광고비 별도</small></p><a class="btn pill" href="#apply" data-cta>이용 신청하기</a></div>
+
+  <dialog class="sheet" id="sheet" aria-labelledby="quick-title"><button class="btn block close" type="button" id="close">닫기</button></dialog>
 
   <script src="script.js"></script>
 </body>
