@@ -111,6 +111,7 @@ main:focus, .apply:focus, .done:focus { outline: none; }
 .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); margin-top: 3rem; }
 .tiles li { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 15.5rem; padding: 2.5rem 2.25rem 2.5rem 2.875rem; border-radius: var(--r-tile); background: var(--tile); }
 .tiles p { font: var(--t-tile); letter-spacing: -.015em; color: var(--ink-2); }
+.tiles picture { display: contents; }
 .tiles img { flex: none; width: 9.5rem; }
 
 /* 맡기는 일 제목: 아래 광고 예시와 붙여 놓는다. */
