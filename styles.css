@@ -97,8 +97,6 @@ main:focus, .apply:focus, .done:focus { outline: none; }
 .btn:hover { background: var(--blue-dark); }
 .btn:active { transform: scale(.97); }
 .btn[disabled] { opacity: .6; cursor: progress; }
-.btn.tint { min-height: 2.75rem; padding: 0 .875rem; border-radius: .625rem; background: var(--blue-tint); color: var(--blue-dark); font-size: 1rem; }
-.btn.tint:hover { background: #d3e7ff; }
 .btn.pill { min-width: 10.875rem; border-radius: var(--r-pill); }
 .btn.block { width: 100%; min-height: 3.5rem; border-radius: 1rem; }
 .btn.close { margin-top: .5rem; background: var(--gray); color: var(--sub); }
@@ -243,7 +241,6 @@ select.input option { color: var(--ink); }
 .top nav { display: flex; gap: 1rem; }
 .top nav a { padding: .75rem .625rem; border-radius: .5rem; color: var(--sub); font: 600 .9375rem/1.34 var(--sans); text-decoration: none; transition: background .2s; }
 .top nav a:hover { background: var(--gray); }
-.top .btn { margin-left: auto; }
 
 /* 첫 화면 */
 .hero { display: flex; flex-direction: column; align-items: center; padding: 7.5rem var(--gutter) 1.875rem; background: var(--tile); text-align: center; }
